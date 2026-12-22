@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excalidraw Viewer</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #fff; font-family: Helvetica, Arial, sans-serif; }
+  #bar { position: fixed; top: 8px; left: 8px; z-index: 10; background: rgba(255,255,255,.92);
+         border: 1px solid #ccc; border-radius: 8px; padding: 6px 10px; font-size: 14px; color: #333; }
+  #bar button { font-size: 16px; margin: 0 2px; padding: 2px 10px; }
+  #stage { position: absolute; inset: 0; overflow: hidden; touch-action: none; cursor: grab; }
+  #stage svg { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+  #msg { padding: 40px; font-size: 20px; color: #333; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "react": "https://esm.sh/react@18.3.1",
+  "react-dom": "https://esm.sh/react-dom@18.3.1",
+  "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+  "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime"
+} }
+<\/script>
+</head>
+<body>
+<div id="bar"><span id="name"></span>
+  <button id="zin">+</button><button id="zout">&minus;</button><button id="fit">Fit</button>
+  <a id="raw" href="#">raw JSON</a></div>
+<div id="stage"><div id="msg">Loading diagram…</div></div>
+<script type="module">
+const DEFAULT_FILE = "tesla-browser-article-narration.excalidraw";
+const params = new URLSearchParams(location.search);
+let file = params.get("file") || DEFAULT_FILE;
+if (!/^[\w.\-\/]+\.excalidraw$/.test(file) || file.includes("..")) file = DEFAULT_FILE;
+const stage = document.getElementById("stage");
+document.getElementById("name").textContent = file + " ";
+document.getElementById("raw").href = file;
+
+let svg = null, scale = 1, tx = 0, ty = 0, sw = 1, sh = 1;
+function apply() { if (svg) svg.style.transform = "translate(" + tx + "px," + ty + "px) scale(" + scale + ")"; }
+function fit() {
+  if (!svg) return;
+  const W = stage.clientWidth, H = stage.clientHeight;
+  scale = Math.min(W / sw, H / sh) * 0.97;
+  tx = (W - sw * scale) / 2; ty = (H - sh * scale) / 2; apply();
+}
+function zoom(f, cx, cy) {
+  cx = cx ?? stage.clientWidth / 2; cy = cy ?? stage.clientHeight / 2;
+  const ns = Math.min(8, Math.max(0.05, scale * f));
+  tx = cx - (cx - tx) * (ns / scale); ty = cy - (cy - ty) * (ns / scale); scale = ns; apply();
+}
+document.getElementById("zin").onclick = () => zoom(1.25);
+document.getElementById("zout").onclick = () => zoom(0.8);
+document.getElementById("fit").onclick = fit;
+stage.addEventListener("wheel", e => { e.preventDefault(); zoom(e.deltaY < 0 ? 1.1 : 0.9, e.clientX, e.clientY); }, { passive: false });
+const pts = new Map(); let pinch = 0;
+stage.addEventListener("pointerdown", e => { stage.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); });
+stage.addEventListener("pointermove", e => {
+  if (!pts.has(e.pointerId)) return;
+  const prev = pts.get(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
+  if (pts.size === 1) { tx += e.clientX - prev[0]; ty += e.clientY - prev[1]; apply(); }
+  else if (pts.size === 2) {
+    const [a, b] = [...pts.values()]; const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+    if (pinch) zoom(d / pinch, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2);
+    pinch = d;
+  }
+});
+const up = e => { pts.delete(e.pointerId); if (pts.size < 2) pinch = 0; };
+stage.addEventListener("pointerup", up); stage.addEventListener("pointercancel", up);
+stage.addEventListener("dblclick", e => zoom(1.5, e.clientX, e.clientY));
+window.addEventListener("resize", fit);
+
+try {
+  const res = await fetch(file + "?t=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error("HTTP " + res.status + " fetching " + file);
+  const scene = await res.json();
+  const { exportToSvg, restore } = await import("https://esm.sh/@excalidraw/excalidraw@0.18.0?deps=react@18.3.1,react-dom@18.3.1");
+  const r = restore(scene, null, null);
+  svg = await exportToSvg({ elements: r.elements,
+    appState: { ...r.appState, exportBackground: true, viewBackgroundColor: scene.appState?.viewBackgroundColor || "#ffffff" },
+    files: scene.files || {} });
+  sw = parseFloat(svg.getAttribute("width")); sh = parseFloat(svg.getAttribute("height"));
+  stage.innerHTML = ""; stage.appendChild(svg); fit();
+  window.__viewerReady = true;
+} catch (err) {
+  stage.innerHTML = '<div id="msg">Could not render diagram: ' + String(err && err.message || err) + '</div>';
+  window.__viewerError = String(err);
+}
+<\/script>
+</body>
+</html>
