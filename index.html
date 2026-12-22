@@ -9,6 +9,7 @@
   #bar { position: fixed; top: 8px; left: 8px; z-index: 10; background: rgba(255,255,255,.92);
          border: 1px solid #ccc; border-radius: 8px; padding: 6px 10px; font-size: 14px; color: #333; }
   #bar button { font-size: 16px; margin: 0 2px; padding: 2px 10px; }
+  #bar select { font-size: 14px; margin: 0 4px; padding: 2px 4px; }
   #stage { position: absolute; inset: 0; overflow: hidden; touch-action: none; cursor: grab; }
   #stage svg { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
   #msg { padding: 40px; font-size: 20px; color: #333; }
@@ -23,7 +24,10 @@
 <\/script>
 </head>
 <body>
-<div id="bar"><span id="name"></span>
+<div id="bar"><label for="pick">Diagram:</label> <select id="pick">
+    <option value="tesla-browser-article-narration.excalidraw">Tesla In-Car Browser — Article Narration</option>
+    <option value="phone-voice-agent-article-narration.excalidraw">Phone Voice-Call Agent — Article Narration</option>
+  </select> <span id="name"></span>
   <button id="zin">+</button><button id="zout">&minus;</button><button id="fit">Fit</button>
   <a id="raw" href="#">raw JSON</a></div>
 <div id="stage"><div id="msg">Loading diagram…</div></div>
@@ -35,6 +39,10 @@ if (!/^[\w.\-\/]+\.excalidraw$/.test(file) || file.includes("..")) file = DEFAUL
 const stage = document.getElementById("stage");
 document.getElementById("name").textContent = file + " ";
 document.getElementById("raw").href = file;
+const pick = document.getElementById("pick");
+if (![...pick.options].some(o => o.value === file)) { const o = document.createElement("option"); o.value = file; o.textContent = file; pick.appendChild(o); }
+pick.value = file;
+pick.onchange = () => { const u = new URL(location.href); u.searchParams.set("file", pick.value); location.href = u.toString(); };
 
 let svg = null, scale = 1, tx = 0, ty = 0, sw = 1, sh = 1;
 function apply() { if (svg) svg.style.transform = "translate(" + tx + "px," + ty + "px) scale(" + scale + ")"; }

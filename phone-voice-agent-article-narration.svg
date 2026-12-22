@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="2350" height="1712" viewBox="0 0 2350.00 1712.50">
+<rect x="0" y="0" width="2350.00" height="1712.50" fill="#ffffff"/>
+<rect x="30.00" y="230.00" width="400.00" height="780.00" rx="32.00" ry="32.00" fill="#f1f8ff" stroke="#74a9e0" stroke-width="2" stroke-dasharray="8 8" opacity="1.0"/>
+<rect x="890.00" y="180.00" width="940.00" height="830.00" rx="32.00" ry="32.00" fill="#fff9f0" stroke="#f0a35e" stroke-width="2" stroke-dasharray="8 8" opacity="1.0"/>
+<rect x="1870.00" y="230.00" width="440.00" height="780.00" rx="32.00" ry="32.00" fill="#f1fbf4" stroke="#69bd84" stroke-width="2" stroke-dasharray="8 8" opacity="1.0"/>
+<rect x="30.00" y="1120.00" width="2280.00" height="320.00" rx="32.00" ry="32.00" fill="#faf7ff" stroke="#a88be0" stroke-width="2" stroke-dasharray="8 8" opacity="1.0"/>
+<rect x="60.00" y="400.00" width="340.00" height="330.00" rx="32.00" ry="32.00" fill="#d0ebff" stroke="#1971c2" stroke-width="2" opacity="1.0"/>
+<rect x="480.00" y="400.00" width="360.00" height="360.00" rx="32.00" ry="32.00" fill="#e5dbff" stroke="#6741d9" stroke-width="3" opacity="1.0"/>
+<rect x="920.00" y="270.00" width="880.00" height="310.00" rx="32.00" ry="32.00" fill="#fff4e6" stroke="#e8590c" stroke-width="2" opacity="1.0"/>
+<rect x="945.00" y="340.00" width="400.00" height="210.00" rx="32.00" ry="32.00" fill="#ffe8cc" stroke="#e8590c" stroke-width="2" opacity="1.0"/>
+<rect x="1375.00" y="340.00" width="400.00" height="210.00" rx="32.00" ry="32.00" fill="#ffd8a8" stroke="#d9480f" stroke-width="2" opacity="1.0"/>
+<rect x="920.00" y="700.00" width="410.00" height="230.00" rx="32.00" ry="32.00" fill="#fff3bf" stroke="#f08c00" stroke-width="2" opacity="1.0"/>
+<rect x="1390.00" y="700.00" width="410.00" height="230.00" rx="32.00" ry="32.00" fill="#ffec99" stroke="#e67700" stroke-width="2" opacity="1.0"/>
+<rect x="1900.00" y="320.00" width="380.00" height="260.00" rx="32.00" ry="32.00" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2" opacity="1.0"/>
+<rect x="1900.00" y="700.00" width="380.00" height="230.00" rx="32.00" ry="32.00" fill="#c3fae8" stroke="#0ca678" stroke-width="2" opacity="1.0"/>
+<rect x="70.00" y="1180.00" width="560.00" height="220.00" rx="32.00" ry="32.00" fill="#f8f0fc" stroke="#9c36b5" stroke-width="2" stroke-dasharray="8 8" opacity="1.0"/>
+<rect x="710.00" y="1180.00" width="1560.00" height="220.00" rx="32.00" ry="32.00" fill="#ffffff" stroke="#845ef7" stroke-width="2" opacity="1.0"/>
+<rect x="50.00" y="1505.00" width="540.00" height="140.00" rx="32.00" ry="32.00" fill="#fff9db" stroke="#f59f00" stroke-width="2" opacity="1.0"/>
+<rect x="620.00" y="1505.00" width="540.00" height="140.00" rx="32.00" ry="32.00" fill="#fff9db" stroke="#f59f00" stroke-width="2" opacity="1.0"/>
+<rect x="1190.00" y="1505.00" width="540.00" height="140.00" rx="32.00" ry="32.00" fill="#fff9db" stroke="#f59f00" stroke-width="2" opacity="1.0"/>
+<rect x="1760.00" y="1505.00" width="540.00" height="140.00" rx="32.00" ry="32.00" fill="#fff9db" stroke="#f59f00" stroke-width="2" opacity="1.0"/>
+<text x="50.00" y="44.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="36px" fill="#1e1e1e" text-anchor="start" opacity="1.0" xml:space="preserve">Phone Voice-Call Article Narration Flow</text>
+<text x="50.00" y="83.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#495057" text-anchor="start" opacity="1.0" xml:space="preserve">A refined concept derived from the Tesla in-car browser article narration flow, adapted for a smartphone voice-call agent</text>
+<text x="230.00" y="471.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">User on a Phone</text>
+<text x="230.00" y="496.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Voice Call</text>
+<text x="230.00" y="521.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="230.00" y="546.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Can say:</text>
+<text x="230.00" y="571.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">"pause" / "resume"</text>
+<text x="230.00" y="596.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">"skip ahead"</text>
+<text x="230.00" y="621.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">ask side questions</text>
+<text x="230.00" y="646.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">about the article</text>
+<text x="230.00" y="671.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">"open it in my browser"</text>
+<text x="660.00" y="450.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Voice Agent</text>
+<text x="660.00" y="473.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">(model-agnostic)</text>
+<text x="660.00" y="495.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="660.00" y="518.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">e.g. Grok voice agent or</text>
+<text x="660.00" y="540.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">open-source STT/TTS stack</text>
+<text x="660.00" y="563.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="660.00" y="585.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Receives voice request</text>
+<text x="660.00" y="608.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Intent recognition</text>
+<text x="660.00" y="630.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Dispatches browser</text>
+<text x="660.00" y="653.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">interactivity tool</text>
+<text x="660.00" y="675.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Manages barge-in &amp;</text>
+<text x="660.00" y="698.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">continuous narration</text>
+<text x="660.00" y="720.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">with turn-taking</text>
+<text x="1145.00" y="394.60" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Option A</text>
+<text x="1145.00" y="417.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Phone's Default Browser</text>
+<text x="1145.00" y="439.60" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="1145.00" y="462.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Controlled through an</text>
+<text x="1145.00" y="484.60" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">accessibility /</text>
+<text x="1145.00" y="507.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">automation layer</text>
+<text x="1575.00" y="394.60" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Option B</text>
+<text x="1575.00" y="417.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Embedded Web View</text>
+<text x="1575.00" y="439.60" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="1575.00" y="462.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Runs inside the agent app</text>
+<text x="1575.00" y="484.60" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Direct DOM access</text>
+<text x="1575.00" y="507.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">for the agent</text>
+<text x="1125.00" y="746.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Page Fetch &amp;</text>
+<text x="1125.00" y="771.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">DOM Processor</text>
+<text x="1125.00" y="796.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="1125.00" y="821.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Fetches page content</text>
+<text x="1125.00" y="846.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Strips ads / nav /</text>
+<text x="1125.00" y="871.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">boilerplate</text>
+<text x="1125.00" y="896.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Extracts article structure</text>
+<text x="1595.00" y="746.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Text Extraction &amp;</text>
+<text x="1595.00" y="771.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Summarization Engine</text>
+<text x="1595.00" y="796.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="1595.00" y="821.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Cleans article text</text>
+<text x="1595.00" y="846.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Chunks narration segments</text>
+<text x="1595.00" y="871.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Summarizes / adapts</text>
+<text x="1595.00" y="896.50" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">for listening</text>
+<text x="2090.00" y="377.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Text-to-Speech (TTS)</text>
+<text x="2090.00" y="399.60" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Synthesis</text>
+<text x="2090.00" y="422.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="2090.00" y="444.60" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Converts narration script</text>
+<text x="2090.00" y="467.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">into streaming speech audio</text>
+<text x="2090.00" y="489.60" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Mixed into the voice</text>
+<text x="2090.00" y="512.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">call audio channel</text>
+<text x="2090.00" y="534.60" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">(not the media channel)</text>
+<text x="2090.00" y="759.00" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Phone Speaker /</text>
+<text x="2090.00" y="784.00" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Earpiece</text>
+<text x="2090.00" y="809.00" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="2090.00" y="834.00" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Plays narration in the call</text>
+<text x="2090.00" y="859.00" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Playback state:</text>
+<text x="2090.00" y="884.00" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">play / pause / skip / speed</text>
+<text x="350.00" y="1228.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Article Context Store</text>
+<text x="350.00" y="1250.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="350.00" y="1273.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Extracted article text +</text>
+<text x="350.00" y="1295.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">narration segments with</text>
+<text x="350.00" y="1318.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">audio timings, enabling</text>
+<text x="350.00" y="1340.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">side questions and</text>
+<text x="350.00" y="1363.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">section summaries</text>
+<text x="1490.00" y="1228.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Phone User Feedback &amp; Controls  (voice commands during the call)</text>
+<text x="1490.00" y="1250.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve"></text>
+<text x="1490.00" y="1273.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">"pause" / "resume"  →  Voice Agent toggles playback state on the phone speaker / earpiece</text>
+<text x="1490.00" y="1295.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">"skip ahead"  →  Voice Agent jumps to the next narration segment (using stored audio timings)</text>
+<text x="1490.00" y="1318.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">"summarize this section"  →  Voice Agent asks the Summarization Engine for a shorter script, then re-synthesizes</text>
+<text x="1490.00" y="1340.85" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">side question about the article  →  Voice Agent answers from the Article Context Store, spoken via TTS</text>
+<text x="1490.00" y="1363.35" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">"open it in my browser"  →  Voice Agent has the Browser Interactivity Tool open the article on screen</text>
+<text x="54.00" y="272.90" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="22px" fill="#1864ab" text-anchor="start" opacity="1.0" xml:space="preserve">1 · User &amp; Voice Call</text>
+<text x="660.00" y="329.00" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#6741d9" text-anchor="middle" opacity="1.0" xml:space="preserve">Central Component</text>
+<text x="914.00" y="222.90" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="22px" fill="#d9480f" text-anchor="start" opacity="1.0" xml:space="preserve">2 · Phone Agent &amp; Content Pipeline</text>
+<text x="1894.00" y="272.90" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="22px" fill="#2b8a3e" text-anchor="start" opacity="1.0" xml:space="preserve">3 · Narration &amp; Audio Output</text>
+<text x="54.00" y="1151.00" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#6741d9" text-anchor="start" opacity="1.0" xml:space="preserve">4 · User Feedback Loop — user hears narration in the call, responds by voice (incl. barge-in), agent updates playback or answers from article context</text>
+<text x="1360.00" y="305.00" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#d9480f" text-anchor="middle" opacity="1.0" xml:space="preserve">Browser Interactivity Tool — two implementation options</text>
+<text x="50.00" y="1489.00" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="20px" fill="#e67700" text-anchor="start" opacity="1.0" xml:space="preserve">Key design differences from the Tesla in-car version</text>
+<text x="320.00" y="1548.65" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">1 · Separate apps</text>
+<text x="320.00" y="1569.90" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Agent &amp; browser are separate apps</text>
+<text x="320.00" y="1591.15" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">coordinating, rather than</text>
+<text x="320.00" y="1612.40" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">one appliance.</text>
+<text x="890.00" y="1548.65" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">2 · Call-channel audio</text>
+<text x="890.00" y="1569.90" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">TTS audio mixes into the voice</text>
+<text x="890.00" y="1591.15" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">call channel, not the media channel,</text>
+<text x="890.00" y="1612.40" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">avoiding ducking conflicts.</text>
+<text x="1460.00" y="1548.65" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">3 · Direct DOM access</text>
+<text x="1460.00" y="1569.90" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">The embedded web view option</text>
+<text x="1460.00" y="1591.15" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">gives the agent direct</text>
+<text x="1460.00" y="1612.40" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">DOM access.</text>
+<text x="2030.00" y="1548.65" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">4 · Barge-in</text>
+<text x="2030.00" y="1569.90" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">Continuous narration with barge-in</text>
+<text x="2030.00" y="1591.15" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">and turn-taking, rather than</text>
+<text x="2030.00" y="1612.40" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="17px" fill="#1e1e1e" text-anchor="middle" opacity="1.0" xml:space="preserve">turn-only interaction.</text>
+<text x="54.00" y="1697.10" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="18px" fill="#1e1e1e" text-anchor="start" opacity="1.0" xml:space="preserve">Legend</text>
+<text x="222.00" y="1695.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#343a40" text-anchor="start" opacity="1.0" xml:space="preserve">Solid arrows: forward data flow (dispatch → content → narration script → speech audio)</text>
+<text x="1152.00" y="1695.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="start" opacity="1.0" xml:space="preserve">Dashed arrows: feedback / control flow (voice requests, user commands, context &amp; playback control)</text>
+<path d="M840.00 580.00 L865.00 580.00 L865.00 425.00 L920.00 425.00" fill="none" stroke="#343a40" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
+<polygon points="920.00,425.00 906.00,430.32 906.00,419.68" fill="#343a40" stroke="#343a40" stroke-width="1" stroke-linejoin="round"/>
+<path d="M1125.00 580.00 L1125.00 700.00" fill="none" stroke="#343a40" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
+<polygon points="1125.00,700.00 1119.68,686.00 1130.32,686.00" fill="#343a40" stroke="#343a40" stroke-width="1" stroke-linejoin="round"/>
+<path d="M1330.00 815.00 L1390.00 815.00" fill="none" stroke="#343a40" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
+<polygon points="1390.00,815.00 1376.00,820.32 1376.00,809.68" fill="#343a40" stroke="#343a40" stroke-width="1" stroke-linejoin="round"/>
+<path d="M1800.00 815.00 L1850.00 815.00 L1850.00 450.00 L1900.00 450.00" fill="none" stroke="#343a40" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
+<polygon points="1900.00,450.00 1886.00,455.32 1886.00,444.68" fill="#343a40" stroke="#343a40" stroke-width="1" stroke-linejoin="round"/>
+<path d="M2090.00 580.00 L2090.00 700.00" fill="none" stroke="#343a40" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
+<polygon points="2090.00,700.00 2084.68,686.00 2095.32,686.00" fill="#343a40" stroke="#343a40" stroke-width="1" stroke-linejoin="round"/>
+<path d="M400.00 580.00 L480.00 580.00" fill="none" stroke="#7048e8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 8" opacity="1.0"/>
+<polygon points="480.00,580.00 466.00,585.32 466.00,574.68" fill="#7048e8" stroke="#7048e8" stroke-width="1" stroke-linejoin="round"/>
+<path d="M2280.00 815.00 L2340.00 815.00 L2340.00 140.00 L230.00 140.00 L230.00 400.00" fill="none" stroke="#7048e8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 8" opacity="1.0"/>
+<polygon points="230.00,400.00 224.68,386.00 235.32,386.00" fill="#7048e8" stroke="#7048e8" stroke-width="1" stroke-linejoin="round"/>
+<path d="M60.00 565.00 L10.00 565.00 L10.00 1415.00 L1490.00 1415.00 L1490.00 1400.00" fill="none" stroke="#7048e8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 8" opacity="1.0"/>
+<polygon points="1490.00,1400.00 1495.32,1414.00 1484.68,1414.00" fill="#7048e8" stroke="#7048e8" stroke-width="1" stroke-linejoin="round"/>
+<path d="M770.00 1180.00 L770.00 760.00" fill="none" stroke="#7048e8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 8" opacity="1.0"/>
+<polygon points="770.00,760.00 775.32,774.00 764.68,774.00" fill="#7048e8" stroke="#7048e8" stroke-width="1" stroke-linejoin="round"/>
+<path d="M1595.00 930.00 L1595.00 1050.00 L550.00 1050.00 L550.00 1180.00" fill="none" stroke="#7048e8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 8" opacity="1.0"/>
+<polygon points="550.00,1180.00 544.68,1166.00 555.32,1166.00" fill="#7048e8" stroke="#7048e8" stroke-width="1" stroke-linejoin="round"/>
+<path d="M590.00 760.00 L590.00 1075.00 L350.00 1075.00 L350.00 1180.00" fill="none" stroke="#7048e8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 8" opacity="1.0"/>
+<polygon points="350.00,1180.00 344.68,1166.00 355.32,1166.00" fill="#7048e8" stroke="#7048e8" stroke-width="1" stroke-linejoin="round"/>
+<path d="M2090.00 1180.00 L2090.00 930.00" fill="none" stroke="#7048e8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 8" opacity="1.0"/>
+<polygon points="2090.00,930.00 2095.32,944.00 2084.68,944.00" fill="#7048e8" stroke="#7048e8" stroke-width="1" stroke-linejoin="round"/>
+<path d="M1690.00 1180.00 L1690.00 930.00" fill="none" stroke="#7048e8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 8" opacity="1.0"/>
+<polygon points="1690.00,930.00 1695.32,944.00 1684.68,944.00" fill="#7048e8" stroke="#7048e8" stroke-width="1" stroke-linejoin="round"/>
+<path d="M140.00 1692.00 L210.00 1692.00" fill="none" stroke="#343a40" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
+<polygon points="210.00,1692.00 196.00,1697.32 196.00,1686.68" fill="#343a40" stroke="#343a40" stroke-width="1" stroke-linejoin="round"/>
+<path d="M1070.00 1692.00 L1140.00 1692.00" fill="none" stroke="#7048e8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 8" opacity="1.0"/>
+<polygon points="1140.00,1692.00 1126.00,1697.32 1126.00,1686.68" fill="#7048e8" stroke="#7048e8" stroke-width="1" stroke-linejoin="round"/>
+<rect x="911.67" y="612.00" width="136.66" height="46.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="1071.31" y="622.00" width="107.39" height="46.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="1280.56" y="667.62" width="158.87" height="24.75" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="1789.46" y="617.00" width="121.08" height="46.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="2034.94" y="617.00" width="110.12" height="46.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="377.16" y="342.00" width="125.67" height="46.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="1284.75" y="127.00" width="475.50" height="26.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="609.71" y="1402.00" width="280.59" height="26.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="693.39" y="1069.00" width="153.22" height="46.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="1084.95" y="1027.00" width="170.11" height="46.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="419.08" y="1052.00" width="101.84" height="46.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="1988.64" y="1042.00" width="202.73" height="26.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<rect x="1594.29" y="997.00" width="191.43" height="46.00" rx="0.00" ry="0.00" fill="#ffffff" stroke="transparent" stroke-width="2" opacity="1.0"/>
+<text x="980.00" y="630.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#343a40" text-anchor="middle" opacity="1.0" xml:space="preserve">dispatch browser</text>
+<text x="980.00" y="650.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#343a40" text-anchor="middle" opacity="1.0" xml:space="preserve">interactivity tool</text>
+<text x="1125.00" y="640.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#343a40" text-anchor="middle" opacity="1.0" xml:space="preserve">page content</text>
+<text x="1125.00" y="660.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#343a40" text-anchor="middle" opacity="1.0" xml:space="preserve">+ DOM</text>
+<text x="1360.00" y="684.88" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="15px" fill="#343a40" text-anchor="middle" opacity="1.0" xml:space="preserve">clean article structure</text>
+<text x="1850.00" y="635.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#343a40" text-anchor="middle" opacity="1.0" xml:space="preserve">narration script</text>
+<text x="1850.00" y="655.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#343a40" text-anchor="middle" opacity="1.0" xml:space="preserve">(segments)</text>
+<text x="2090.00" y="635.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#343a40" text-anchor="middle" opacity="1.0" xml:space="preserve">streaming</text>
+<text x="2090.00" y="655.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#343a40" text-anchor="middle" opacity="1.0" xml:space="preserve">speech audio</text>
+<text x="440.00" y="360.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">voice request</text>
+<text x="440.00" y="380.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">(speech to text)</text>
+<text x="1522.50" y="145.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">heard narration + playback status  (audible feedback in the call)</text>
+<text x="750.00" y="1420.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">follow-up voice commands / barge-in</text>
+<text x="770.00" y="1087.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">commands routed</text>
+<text x="770.00" y="1107.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">back through agent</text>
+<text x="1170.00" y="1045.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">store article text</text>
+<text x="1170.00" y="1065.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">+ segments &amp; timings</text>
+<text x="470.00" y="1070.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">query article</text>
+<text x="470.00" y="1090.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">context</text>
+<text x="2090.00" y="1060.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">play / pause / skip / speed</text>
+<text x="1690.00" y="1015.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">"summarize this section"</text>
+<text x="1690.00" y="1035.20" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-size="16px" fill="#7048e8" text-anchor="middle" opacity="1.0" xml:space="preserve">→ shorter script</text>
+</svg>

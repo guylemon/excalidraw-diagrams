@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import json, sys
 path = sys.argv[1] if len(sys.argv) > 1 else "tesla-browser-article-narration.excalidraw"
+# optional: --contain parent:child,child  (children intentionally nested inside a container box)
 d = json.load(open(path))
 errs = []
 assert d["type"] == "excalidraw" and d["version"] == 2 and d["source"] == "https://excalidraw.com"
@@ -38,16 +39,28 @@ for e in els:
 
 # overlaps between component boxes (non-zone rectangles)
 boxes = [e for e in els if e["type"] == "rectangle" and not e["id"].startswith("zone-") and not e["id"].endswith("-bg")]
+contained = {}  # child id -> parent id
+for arg in sys.argv[2:]:
+    if arg.startswith("--contain="):
+        parent, kids = arg[len("--contain="):].split(":")
+        for k in kids.split(","):
+            contained[k] = parent
+def nested_ok(a, b):
+    return contained.get(a["id"]) == b["id"] or contained.get(b["id"]) == a["id"]
+for k, p in contained.items():
+    c, pc = by[k], by[p]
+    if not (pc["x"] <= c["x"] and pc["y"] <= c["y"] and c["x"] + c["width"] <= pc["x"] + pc["width"] and c["y"] + c["height"] <= pc["y"] + pc["height"]):
+        errs.append(f"{k} not fully inside container {p}")
 def overlap(a, b, pad=0):
     return not (a["x"] + a["width"] + pad <= b["x"] or b["x"] + b["width"] + pad <= a["x"] or
                 a["y"] + a["height"] + pad <= b["y"] or b["y"] + b["height"] + pad <= a["y"])
 for i, a in enumerate(boxes):
     for b in boxes[i+1:]:
-        if overlap(a, b): errs.append(f"box overlap {a['id']} / {b['id']}")
+        if overlap(a, b) and not nested_ok(a, b): errs.append(f"box overlap {a['id']} / {b['id']}")
 # free text vs boxes
 for t in [e for e in els if e["type"] == "text" and not e.get("containerId")]:
     for b in boxes:
-        if overlap(t, b): errs.append(f"text {t['id']} overlaps box {b['id']}")
+        if overlap(t, b) and contained.get(t["id"]) != b["id"]: errs.append(f"text {t['id']} overlaps box {b['id']}")
 texts = [e for e in els if e["type"] == "text"]
 for i, a in enumerate(texts):
     for b in texts[i+1:]:
@@ -70,15 +83,18 @@ for a in [e for e in els if e["type"] == "arrow"]:
              a["endBinding"]["elementId"] if a.get("endBinding") else None}
     for b in boxes:
         if b["id"] in bound: continue
+        if any(contained.get(x) == b["id"] for x in bound): continue  # arrow ending on a nested child may cross its container
         for p, q in segments(a):
             if seg_hits_box(p, q, b): errs.append(f"arrow {a['id']} passes through box {b['id']}")
 
 # arrows stay inside zones? (informational) -- components must be inside their zone
 zones = {e["id"]: e for e in els if e["id"].startswith("zone-")}
 groups = {"grp-driver-voice": "zone-driver-voice", "grp-browser-pipeline": "zone-browser-pipeline",
-          "grp-narration-audio": "zone-narration-audio", "grp-feedback-loop": "zone-feedback-loop"}
+          "grp-narration-audio": "zone-narration-audio", "grp-feedback-loop": "zone-feedback-loop",
+          "grp-user-voice-call": "zone-user-voice-call", "grp-phone-content-pipeline": "zone-phone-content-pipeline"}
 for b in boxes:
     for g in b["groupIds"]:
+        if g not in groups: continue  # groups without a zone (central agent, callouts)
         z = zones[groups[g]]
         if not (z["x"] <= b["x"] and z["y"] <= b["y"] and b["x"] + b["width"] <= z["x"] + z["width"] and b["y"] + b["height"] <= z["y"] + z["height"]):
             errs.append(f"{b['id']} not inside {z['id']}")
